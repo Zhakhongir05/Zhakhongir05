@@ -15,7 +15,7 @@ Here are the projects I'm currently working on:
     * Uses **Tesseract OCR** to extract data from vehicle documents.
     * Features a full **CRUD** (Create, Read, Update, Delete) system for managing custom shippers/ports, which are saved in a `.json` file.
 
-2.  **[Invoice Generator OCR](https://github.com/Zhakhongir05/YOUR-DESKTOP-REPO-NAME)**
+2.  **[Invoice Generator OCR](https://github.com/Zhakhongir05/Invoice-Generator-OCR)**
     * The original desktop version built with **Python**, **Tkinter**, and **ttkbootstrap**.
     * Performs OCR and generates `.docx` files locally.
 
