@@ -29,7 +29,7 @@ Here are some of the technologies I work with:
 * **Backend:** Flask
 * **Frontend:** HTML, CSS, Tailwind CSS
 * **ML/Data:** Tesseract (OCR), OpenCV, Pillow (PIL), Pandas, NumPy
-* **Databases:** (Add any databases you've used, e.g., SQLite, PostgreSQL)
+* **Databases:** 
 * **Tools:** Git, GitHub, VS Code
 
 ---
